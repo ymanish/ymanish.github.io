@@ -39,6 +39,8 @@ author:
   # Social media
   linkedin         : "manish-yadav-phd-191370a2"
 
+  orcid            : "https://orcid.org/0009-0005-1700-7254" # https://orcid.org/0000-0002-1234-5678
+
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   books:
