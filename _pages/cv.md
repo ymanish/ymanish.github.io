@@ -9,56 +9,34 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+[Download my CV (PDF)](/files/cv-manish-yadav.pdf){: .btn .btn--primary}
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Education
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- **PhD, Physics (Biophysics)**, TU Dresden, 2021–2026
+- **B.Tech & M.Tech, Biological Sciences & Bioengineering**, IIT Kanpur, 2013–2018
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Experience
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- **Postdoctoral Scientist**, Physics of Life (PoL), TU Dresden — Feb 2026–present
+- **Doctoral Researcher**, Physics of Life (PoL), TU Dresden — Sep 2021–Feb 2026
+- **Senior Data Scientist**, Sigmoid Analytics, Bengaluru — Apr 2019–Jul 2021
+- **Data Scientist**, Flynava Technologies, Bengaluru — Jul 2018–Mar 2019
+
+## Skills
+
+- **ML & Data Science:** predictive modeling, forecasting, recommender systems, reinforcement learning, neural nets, PINNs, MLOps, A/B testing, model monitoring
+- **Programming & Computing:** Python, C, R, SQL, PySpark, NumPy, Pandas, scikit-learn, TensorFlow, AWS EMR, Bash, Git, HPC, Singularity
+- **Modeling & Theory:** statistical mechanics, stochastic processes, Monte Carlo, Markov chains, biophysical modeling, genomics (NGS)
+
+## Awards
+
+- Best Poster Award — 11th Intl. Conference of Biological Physics, Seoul (2023)
+- Sigmoid "Above & Beyond" (2020) and "Three Cheers" (2019)
+- Summer Innovation Award, IIT Kanpur (2016)
+- National Merit Scholarship (ESSA), Indian Army (2013)
+- JEE Advanced — Rank 2505 among 1.4 million candidates (2013)
+
+## Publications
+
+See the [Publications](/publications/) page.
