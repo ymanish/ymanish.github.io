@@ -25,62 +25,19 @@ author:
   # Biographic information
   avatar           : "profile.jpg"
   name             : "Manish Yadav"
-  pronouns         : ""
   bio              : "Postdoctoral scientist — chromatin physics & machine learning, PoL, TU Dresden."
   location         : "Dresden, Germany"
-  employer         : ""
-  uri              : ""
   email            : "manish20072013@gmail.com"
 
   # Academic websites
-  academia         : ""
-  arxiv            : ""
   googlescholar    : "https://scholar.google.com/citations?user=uqXp1jAAAAAJ"
-  inspire-hep      : ""
-  impactstory      : ""
-  orcid            : ""
-  semantic         : ""
-  ssrn             : ""
-  pubmed           : ""
-  researchgate     : ""
-  scopus           : ""
-  zotero           : ""
 
 
   # Repositories and software development
-  bitbucket        : ""
-  codepen          : ""
-  dribbble         : ""
   github           : "ymanish"
-  kaggle           : ""
-  stackoverflow    : ""
 
   # Social media
-  artstation       : ""
-  bluesky          : ""
-  facebook         : ""
-  flickr           : ""
-  foursquare       : ""
-  goodreads        : ""
-  google_plus      : ""
-  keybase          : ""
-  instagram        : ""
-  lastfm           : ""
   linkedin         : "manish-yadav-phd-191370a2"
-  mastodon         : ""
-  medium           : ""
-  pinterest        : ""
-  soundcloud       : ""
-  steam            : ""
-  telegram         : ""
-  tumblr           : ""
-  twitter          : ""
-  vine             : ""
-  weibo            : ""
-  wikipedia        : ""
-  xing             : ""
-  youtube          : ""
-  zhihu            : ""
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
