@@ -71,17 +71,18 @@ Two short paragraphs based on the user's supplied text:
 > chromatin physics — specifically how chromatin compaction regulates gene
 > expression and epigenetic information.
 >
-> I completed my PhD at TU Dresden, where I worked on [PhD research summary —
-> sequence-dependent nucleosome energetics and nucleosome–protamine
-> competition]. Prior to my PhD I worked as a Data Scientist (Sigmoid Analytics,
-> Flynava Technologies), solving forecasting, recommendation, and lead-scoring
-> problems. I finished my BT-MT dual degree in Biological Sciences and
-> Bioengineering at IIT Kanpur, where I worked with Dr. R. Sankararamakrishnan.
-> Outside research I enjoy basketball, mountaineering, and cycling — some photos
-> are on the Gallery page.
+> I completed my PhD in the same group, supervised by Helmut Schiessel, where I
+> developed the first scalable, genome-wide framework for sequence-dependent
+> nucleosome energetics and built stochastic models of nucleosome–protamine
+> competition during spermiogenesis. Prior to my PhD I worked as a Data Scientist
+> (Sigmoid Analytics, Flynava Technologies), solving forecasting, recommendation,
+> and lead-scoring problems. I finished my BT-MT dual degree in Biological
+> Sciences and Bioengineering at IIT Kanpur, where I worked with Dr. R.
+> Sankararamakrishnan. Outside research I enjoy basketball, mountaineering, and
+> cycling — some photos are on the Gallery page.
 
-(Exact wording finalized during implementation; the placeholder bracketed text
-above will be filled from the CV research descriptions.)
+(Wording finalized; PhD supervisor = Helmut Schiessel, IIT Kanpur advisor = Dr.
+R. Sankararamakrishnan, both confirmed by the user.)
 
 ### Research interests (tags)
 Chromatin physics · Nucleosome energetics · Statistical mechanics · Polymer
