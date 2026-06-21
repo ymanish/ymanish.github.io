@@ -9,7 +9,7 @@ All content is Markdown. Edit a file, commit, and push — GitHub Pages rebuilds
 | To change / add a...        | Edit / add a file in...                                                  |
 | --------------------------- | ------------------------------------------------------------------------ |
 | Bio / home page             | `_pages/about.md`                                                        |
-| Publication                 | `_publications/` (copy an existing file, rename `YYYY-MM-DD-slug.md`, edit) |
+| Publication                 | add the entry to `markdown_generator/publication.bib`, then regenerate (see below) |
 | Research / industry project | `_portfolio/` (copy an existing file, edit)                              |
 | CV text                     | `_pages/cv.md`                                                           |
 | CV PDF                      | replace `files/cv-manish-yadav.pdf`                                      |
@@ -21,9 +21,23 @@ You can edit directly on github.com (open the file → pencil icon → commit) �
 
 ### Adding a publication
 
-Each file in `_publications/` needs `category: manuscripts` in its front matter to
-appear under "Journal Articles" on the Publications page. Copy an existing file in
-that folder as a template.
+Publications are driven by a single BibTeX file: `markdown_generator/publication.bib`.
+The Publications page lists each entry with a link to the original (from the `url`
+or `doi` field).
+
+To add a paper:
+
+1. Add the BibTeX entry to `markdown_generator/publication.bib`
+   (don't use `%` comment lines — BibTeX doesn't support them and the parser will fail).
+2. Regenerate the publication files:
+   ```bash
+   cd markdown_generator
+   python3 pubsFromBib.py        # needs: pip install --user pybtex
+   ```
+   This rewrites the files in `_publications/` from the `.bib`.
+3. Commit and push the changed `.bib` and `_publications/` files.
+
+(Or just send me the new BibTeX entry and I'll regenerate it for you.)
 
 ### Adding gallery photos
 

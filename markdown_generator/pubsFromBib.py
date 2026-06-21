@@ -26,22 +26,22 @@ import re
 
 #todo: incorporate different collection types rather than a catch all publications, requires other changes to template
 publist = {
-    "proceeding": {
-        "file" : "proceedings.bib",
-        "venuekey": "booktitle",
-        "venue-pretext": "In the proceedings of ",
-        "collection" : {"name":"publications",
-                        "permalink":"/publication/"}
-        
-    },
     "journal":{
-        "file": "pubs.bib",
+        "file": "publication.bib",
         "venuekey" : "journal",
         "venue-pretext" : "",
         "collection" : {"name":"publications",
                         "permalink":"/publication/"}
-    } 
+    }
 }
+
+# Strip LaTeX markup that shows up in author names / titles (e.g. the
+# "$^{*}$" equal-contribution markers in this .bib) so the rendered
+# citation stays clean.
+def strip_latex(text):
+    for token in ["$", "^", "{", "}", "\\", "*"]:
+        text = text.replace(token, "")
+    return text.strip()
 
 html_escape_table = {
     "&": "&amp;",
@@ -98,9 +98,20 @@ for pubsource in publist:
             #Build Citation from text
             citation = ""
 
-            #citation authors - todo - add highlighting for primary author?
+            #citation authors - clean LaTeX markup, keep full given names,
+            #and shorten very long author lists with "et al."
+            names = []
             for author in bibdata.entries[bib_id].persons["author"]:
-                citation = citation+" "+author.first_names[0]+" "+author.last_names[0]+", "
+                given = " ".join(author.first_names)
+                family = " ".join(author.last_names)
+                name = strip_latex((given + " " + family).strip())
+                if name:
+                    names.append(name)
+            if len(names) > 8:
+                author_str = ", ".join(names[:8]) + ", et al"
+            else:
+                author_str = ", ".join(names)
+            citation = author_str + ". "
 
             #citation title
             citation = citation + "\"" + html_escape(b["title"].replace("{", "").replace("}","").replace("\\","")) + ".\""
