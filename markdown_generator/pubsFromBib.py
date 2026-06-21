@@ -98,13 +98,21 @@ for pubsource in publist:
             #Build Citation from text
             citation = ""
 
-            #citation authors - clean LaTeX markup, keep full given names,
+            #citation authors - clean LaTeX markup, keep full names (including
+            #particles like "van"/"de"), flag equal-contribution markers ("$^{*}$"),
             #and shorten very long author lists with "et al."
             names = []
+            equal_contrib = False
             for author in bibdata.entries[bib_id].persons["author"]:
-                given = " ".join(author.first_names)
-                family = " ".join(author.last_names)
-                name = strip_latex((given + " " + family).strip())
+                # order: first, middle, von/prelast (e.g. "van"), last, lineage
+                parts = (author.first_names + author.middle_names
+                         + author.prelast_names + author.last_names
+                         + author.lineage_names)
+                raw = " ".join(parts).strip()
+                name = strip_latex(raw)
+                if "*" in raw:            # equal-contribution marker in the .bib
+                    name = name + "*"
+                    equal_contrib = True
                 if name:
                     names.append(name)
             if len(names) > 8:
@@ -121,8 +129,10 @@ for pubsource in publist:
 
             citation = citation + " " + html_escape(venue)
             citation = citation + ", " + pub_year + "."
+            if equal_contrib:
+                citation = citation + " *Equal contribution."
 
-            
+
             ## YAML variables
             md = "---\ntitle: \""   + html_escape(b["title"].replace("{", "").replace("}","").replace("\\","")) + '"\n'
             

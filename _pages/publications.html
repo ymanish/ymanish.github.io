@@ -10,7 +10,7 @@ author_profile: true
 {% endif %}
 
 {% assign pubs = site.publications | sort: 'date' | reverse %}
-<ol class="publication-list" reversed>
+<ol class="publication-list">
   {% for post in pubs %}
     <li style="margin-bottom: 1.1em;">
       {{ post.citation }}
