@@ -39,6 +39,29 @@ To add a paper:
 
 (Or just send me the new BibTeX entry and I'll regenerate it for you.)
 
+### Visitor analytics (GoatCounter)
+
+The site is wired for [GoatCounter](https://www.goatcounter.com) — a free,
+privacy-friendly visitor counter (no cookie-consent banner needed). It shows how
+many people visit, which pages, where they come from (referrers), and their
+country.
+
+To turn it on:
+
+1. Create a free account at <https://www.goatcounter.com> and pick a site code
+   (your dashboard lives at `https://YOURCODE.goatcounter.com`).
+2. Put that code in `_config.yml`:
+   ```yaml
+   analytics:
+     provider: "custom"
+     goatcounter:
+       code: YOURCODE
+   ```
+3. Commit and push. Stats appear in your GoatCounter dashboard within a minute
+   of the next visit.
+
+Until `code` is filled in, no analytics script is loaded (safe to leave blank).
+
 ### Adding gallery photos
 
 1. Put image files in `images/` (e.g. `images/climbing-1.jpg`).
