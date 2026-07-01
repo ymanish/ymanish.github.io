@@ -114,9 +114,15 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               :  "custom" # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
+  # GoatCounter (privacy-friendly, no cookie banner needed).
+  # After you create a free account at https://www.goatcounter.com, put your
+  # site code here (the "YOURCODE" part of https://YOURCODE.goatcounter.com).
+  # Until this is filled in, no analytics script is loaded.
+  goatcounter:
+    code                 :  ymanish
 
 
 # Reading Files
