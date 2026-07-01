@@ -122,7 +122,7 @@ analytics:
   # site code here (the "YOURCODE" part of https://YOURCODE.goatcounter.com).
   # Until this is filled in, no analytics script is loaded.
   goatcounter:
-    code                 :
+    code                 :  ymanish
 
 
 # Reading Files
